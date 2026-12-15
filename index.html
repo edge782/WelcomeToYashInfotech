@@ -1,209 +1,129 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Yash Infotech</title>
+<title>Attendance & Staff</title>
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#0f766e">
 <link rel="apple-touch-icon" href="icon-192.png">
 <style>
 :root{--bg:#eef2f4;--c:#fff;--t:#15232b;--m:#5d717c;--a:#0f766e;--g:#15803d;--r:#b91c1c;--b:#d5dee3}
-@media(prefers-color-scheme:dark){:root{--bg:#0c1519;--c:#122128;--t:#e6eef1;--m:#8fa6b0;--a:#2dd4bf;--b:#244048;--g:#16a34a;--r:#dc2626}}
+@media(prefers-color-scheme:dark){:root{--bg:#0c1519;--c:#122128;--t:#e6eef1;--m:#8fa6b0;--a:#2dd4bf;--b:#244048}button{color:#04211d}}
 *{box-sizing:border-box}
 body{margin:0;font:16px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--t)}
 .w{max-width:560px;margin:0 auto;padding:16px}
-.card{background:var(--c);border:1px solid var(--b);border-radius:12px;padding:16px;margin-bottom:12px}
+.card{background:var(--c);border:1px solid var(--b);border-radius:12px;padding:14px 16px;margin-bottom:10px}
 h1{font-size:22px;margin:0}h2{font-size:17px;margin:0}
-input,select{width:100%;padding:12px;margin:0 0 10px;border:1px solid var(--b);border-radius:8px;background:var(--bg);color:var(--t);font:inherit}
+input,select{width:100%;padding:11px;margin:0 0 10px;border:1px solid var(--b);border-radius:8px;background:var(--bg);color:var(--t);font:inherit}
 label{display:block;font-size:13px;color:var(--m);margin-bottom:3px}
 button{padding:12px 16px;border:0;border-radius:8px;background:var(--a);color:#fff;font:inherit;font-weight:600;cursor:pointer}
-@media(prefers-color-scheme:dark){button{color:#04211d}}
 button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:2px solid var(--a);outline-offset:2px}
 button.g{background:var(--g);color:#fff}button.r{background:var(--r);color:#fff}
-button.l{background:none;color:var(--a);padding:6px 0}
-button.l.rm{color:var(--r)}
+button.l{background:none;color:var(--a);padding:6px 4px}
+button.k{background:none;border:1px solid var(--b);color:var(--t)}
 button:disabled{opacity:.35;cursor:default}
 .row{display:flex;gap:10px}.row>*{flex:1}
-.acts{margin-top:10px;justify-content:space-between}
 .m{color:var(--m);font-size:14px}
-.top{display:flex;justify-content:space-between;align-items:center;margin:4px 0 14px}
-.wel{background:var(--a);color:#fff;border-radius:12px;padding:12px 16px;font-weight:700;text-align:center;margin-bottom:12px}
-@media(prefers-color-scheme:dark){.wel{color:#04211d}}
+.top{display:flex;justify-content:space-between;align-items:center;margin:4px 0 12px}
 .s{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}
 .s div{background:var(--bg);border-radius:8px;padding:8px 10px;font-size:13px;color:var(--m)}
-.s b{display:block;font-size:19px;color:var(--t)}
-.s b.p{color:var(--g)}.s b.a{color:var(--r)}
-.s span{display:block;font-size:12px;margin-top:2px}
+.s b{display:block;font-size:18px;color:var(--t)}
 .big{font-size:30px;font-weight:700}
 .st{display:inline-block;font-size:13px;font-weight:600;padding:2px 10px;border-radius:99px;border:1px solid currentColor}
 .p{color:var(--g)}.o{color:var(--m)}.a{color:var(--r)}
 .hd{display:flex;justify-content:space-between;align-items:center;gap:8px}
 summary{cursor:pointer;font-weight:600;color:var(--a)}
-.pic{width:100%;height:120px;object-fit:cover;border-radius:8px;display:block;margin-top:4px}
-.sh .pic{height:auto;max-height:260px}
-#err{color:var(--r);font-size:14px;min-height:20px;margin-top:8px}
-.nv{display:flex;justify-content:space-between;align-items:center;padding:8px 16px}
-.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;margin-top:12px}
-.cal .hh{font-size:11px;color:var(--m);text-align:center}
-button.d{padding:0;aspect-ratio:1;border-radius:8px;font-size:14px;font-weight:600;background:var(--bg);color:var(--m);border:2px solid transparent}
-button.d:disabled{opacity:1}
-button.d.d-p{background:var(--g);color:#fff}
-button.d.d-a{background:var(--r);color:#fff}
-button.d.d-o{background:var(--b);color:var(--m)}
-button.d.d-t{border:2px dashed var(--r);color:var(--r)}
-button.d.d-f,button.d.d-n{opacity:.4}
-button.d.tod{box-shadow:0 0 0 2px var(--a)}
-.lg{display:flex;gap:14px;font-size:13px;margin-top:10px;flex-wrap:wrap}
-.ov{position:fixed;inset:0;background:#0009;display:flex;align-items:flex-end;justify-content:center;z-index:9}
-.sh{background:var(--c);width:100%;max-width:560px;max-height:92vh;overflow:auto;border-radius:16px 16px 0 0;padding:16px}
-.me{color:var(--r);font-size:14px;min-height:20px;margin:6px 0}
+.er{color:var(--r);font-size:14px;min-height:20px;margin-top:8px}
+.rw{display:grid;grid-template-columns:46px 1fr 1fr;gap:6px;padding:7px 0;border-top:1px solid var(--b);font-size:14px;align-items:center}
+.rw button.l{padding:0 4px}.rw a{text-decoration:none;margin-left:2px}
+.bt{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.bt button{flex:1 1 30%;padding:9px 6px;font-size:14px}
+dialog{width:min(92vw,520px);border:1px solid var(--b);border-radius:12px;background:var(--c);color:var(--t);padding:16px}
+dialog::backdrop{background:#0008}
 </style></head><body><div class="w" id="app"></div>
 <script type="module">
 import{initializeApp}from"https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js";
-import{getAuth,onAuthStateChanged,signInWithEmailAndPassword,createUserWithEmailAndPassword,signOut}from"https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js";
-import{getFirestore,doc,getDoc,setDoc,updateDoc,deleteDoc,getDocs,writeBatch,collection,query,where,onSnapshot}from"https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js";
+import{getAuth,onAuthStateChanged,signInWithEmailAndPassword,createUserWithEmailAndPassword,signOut,updatePassword,updateEmail}from"https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js";
+import{getFirestore,doc,getDoc,setDoc,collection,query,where,onSnapshot}from"https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js";
 
 const cfg={apiKey:"AIzaSyBg4KZF38iCp6KWu2SnLgpuPqDuJu6jRuA",authDomain:"edgeontop-5749a.firebaseapp.com",projectId:"edgeontop-5749a",storageBucket:"edgeontop-5749a.firebasestorage.app",messagingSenderId:"1077068836699",appId:"1:1077068836699:web:42eab31206fcda647ab47e"};
-const app=initializeApp(cfg),auth=getAuth(app),db=getFirestore(app);
-const auth2=getAuth(initializeApp(cfg,"second"));
-const $=document.getElementById("app");
-const pad=n=>String(n).padStart(2,"0");
-const ymd=d=>`${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
-const mk=(y,m)=>`${y}-${pad(m+1)}`;
-const now=new Date(),Y=now.getFullYear(),M=now.getMonth(),D=now.getDate();
-const mon=mk(Y,M),today=ymd(now);
+const app=initializeApp(cfg),auth=getAuth(app),db=getFirestore(app),auth2=getAuth(initializeApp(cfg,"second"));
+const q=i=>document.getElementById(i),v=i=>q(i).value,$=q("app");
+const pad=n=>String(n).padStart(2,"0"),ds=d=>`${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
+const now=new Date(),Y=now.getFullYear(),M=now.getMonth(),D=now.getDate(),today=ds(now),mon=today.slice(0,7);
 const E=s=>s.trim().toLowerCase().replace(/\s+/g,"")+"@attendance.app";
-const tm=t=>t?new Date(t).toLocaleTimeString([],{hour:"2-digit",minute:"2-digit"}):"--";
-const hhmm=t=>{const d=new Date(t);return pad(d.getHours())+":"+pad(d.getMinutes())};
-const hm=m=>{m=Math.abs(Math.round(m));return m>=60?`${Math.floor(m/60)}h ${m%60}m`:`${m}m`};
+const tm=x=>x?new Date(x).toLocaleTimeString([],{hour:"2-digit",minute:"2-digit"}):"--";
 const rs=n=>"₹"+Math.round(n).toLocaleString("en-IN");
-const MN=(y,m)=>new Date(y,m,1).toLocaleString("en-IN",{month:"long",year:"numeric"});
-const fdate=ds=>new Date(ds+"T00:00:00").toLocaleDateString("en-IN",{weekday:"short",day:"numeric",month:"short",year:"numeric"});
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const MSG={"auth/invalid-credential":"Username ya password galat hai.","auth/email-already-in-use":"Ye username pehle se hai (hataye hue servant ka username dobara use nahi ho sakta).","auth/weak-password":"Password kam se kam 6 akshar ka rakho.","auth/operation-not-allowed":"Firebase console me Email/Password enable karo.","permission-denied":"Permission nahi mili. Firestore rules check karo (firestore.rules file dekho)."};
-const say=e=>{const x=document.getElementById("err");if(x)x.textContent=MSG[e.code]||e.message||String(e)};
-let unsubs=[],attU=null,skip=false;
-const clear=()=>{unsubs.forEach(u=>u());unsubs=[];if(attU){attU();attU=null}};
-const watch=(q,cb)=>{if(attU)attU();attU=onSnapshot(q,cb,say)};
-const DAYS=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
 
-/* ---------- hisaab ---------- */
-const wk=r=>r&&r.in&&r.out?Math.round((r.out-r.in)/6e4):null; // kaam ke minute
-function calc(u,recs,y,m){
-  const key=mk(y,m),nd=new Date(y,m+1,0).getDate(),by={};
-  recs.forEach(r=>{if(r.uid===u.id)by[r.date]=r});
-  const sm=(u.shift||8)*60;
-  let present=0,absent=0,extra=0,short=0;const days=[];
-  for(let d=1;d<=nd;d++){
-    const ds=`${key}-${pad(d)}`,r=by[ds];let st;
-    if(r){st="p";present++;const w=wk(r);if(w!=null){const x=w-sm;if(x>0)extra+=x;else short-=x}}
-    else if(u.joined&&ds<u.joined)st="n";
-    else if(ds>today)st="f";
-    else if(new Date(y,m,d).getDay()===Number(u.off))st="o";
-    else if(ds===today)st="t";
-    else{st="a";absent++}
-    days.push({d,ds,st,r});
-  }
-  const sal=u.sal||0,pm=(u.rate||0)/60;
-  const ded=absent*sal/nd,ot=extra*pm,cut=short*pm;
-  return{nd,days,present,absent,extra,short,sal,ded,ot,cut,pay:Math.max(0,sal-ded+ot-cut),t:by[today],td:days.find(x=>x.ds===today)?.st,first:new Date(y,m,1).getDay()};
-}
-const badge=c=>c.t?(c.t.out?`<span class="st o">Out ${tm(c.t.out)}</span>`:'<span class="st p">Present</span>'):c.td==="o"?'<span class="st o">Weekly off</span>':'<span class="st a">Absent</span>';
-const grid=c=>`<div class="s"><div>Present din<b>${c.present}</b></div><div>Absent din<b>${c.absent}</b></div><div>Overtime<b class="p">+${hm(c.extra)}</b></div><div>Jaldi gaye / kam time<b class="a">−${hm(c.short)}</b></div></div>
-<div class="s" style="grid-template-columns:1fr"><div>Salary (is mahine)<b>${rs(c.pay)}</b><span>${rs(c.sal)} − absent ${rs(c.ded)} + overtime ${rs(c.ot)} − kam time ${rs(c.cut)}</span></div></div>`;
-const bar=u=>`<div class="wel">Yash Infotech me aapka swagat hai 🙏</div><div class="top"><div><h1>${esc(u.name)}</h1><div class="m">${u.role==="host"?"Host":"Servant"}</div></div><button class="l" id="out">Logout</button></div>`;
-const bindOut=()=>document.getElementById("out").onclick=()=>signOut(auth);
-const pic=(p,l)=>p?`<div><div class="m">${l}</div><img class="pic" src="${p}" alt="${l} photo"></div>`:"";
+let L="en";try{L=localStorage.l||"en"}catch{}
+const H={"Attendance & Staff":"हाज़िरी और स्टाफ","Login":"लॉगिन","Logout":"लॉगआउट","Username":"यूज़रनेम","Password":"पासवर्ड","Your name":"आपका नाम","Create host account":"होस्ट अकाउंट बनाओ","New host account":"नया होस्ट अकाउंट","Have an account? Login":"अकाउंट है? लॉगिन","Host":"होस्ट","Servant":"नौकर","Today":"आज","In":"अंदर","Out":"बाहर","Check in":"चेक-इन","Check out":"चेक-आउट","This period":"इस महीने","Present days":"हाज़िर दिन","Absent days":"गैरहाज़िर दिन","Absent":"गैरहाज़िर","Present":"मौजूद","Overtime":"ओवरटाइम","Minus time":"माइनस टाइम","Salary so far":"अब तक की सैलरी","Full month salary":"पूरे महीने की सैलरी","Present today":"आज मौजूद","Add servant":"नौकर जोड़ो","Name":"नाम","Monthly salary (₹)":"मासिक सैलरी (₹)","Overtime rate / hour (₹)":"ओवरटाइम रेट / घंटा (₹)","Shift hours":"शिफ्ट घंटे","Weekly off":"साप्ताहिक छुट्टी","Salary month starts on day":"सैलरी महीना शुरू होने का दिन","None":"कोई नहीं","Add":"जोड़ो","Edit":"बदलो","Time":"समय","Excel":"एक्सेल","All Excel":"सबका एक्सेल","Save":"सेव करो","Close":"बंद करो","Check in now":"अभी चेक-इन","Check out now":"अभी चेक-आउट","Date":"तारीख","New username":"नया यूज़रनेम","New password":"नया पासवर्ड","Current password":"अभी का पासवर्ड","No photo":"फोटो नहीं है","No servant yet. Add one below.":"अभी कोई नौकर नहीं है। नीचे से जोड़ो।","Wrong username or password.":"यूज़रनेम या पासवर्ड गलत है।","This username is taken.":"ये यूज़रनेम पहले से है।","Password needs 6+ characters.":"पासवर्ड कम से कम 6 अक्षर का रखो।","Permission denied. Check Firestore rules.":"अनुमति नहीं मिली। Firestore rules जाँचो।","Servant added.":"नौकर जुड़ गया।"};
+const t=k=>L==="hi"&&H[k]||k;
+const tg=f=>{L=L==="hi"?"en":"hi";try{localStorage.l=L}catch{}f()};
+const MSG={"auth/invalid-credential":"Wrong username or password.","auth/email-already-in-use":"This username is taken.","auth/weak-password":"Password needs 6+ characters.","auth/operation-not-allowed":"Enable Email/Password in Firebase console (or Firebase blocked this change).","permission-denied":"Permission denied. Check Firestore rules."};
+const say=(e,i="err")=>{const x=q(i);if(x)x.textContent=t(MSG[e.code]||e.message||String(e))};
+const DAYS=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],DH=["रविवार","सोमवार","मंगलवार","बुधवार","गुरुवार","शुक्रवार","शनिवार"];
+const offSel=s=>`<select id="so"><option value="-1">${t("None")}</option>${(L==="hi"?DH:DAYS).map((d,i)=>`<option value="${i}"${i==s?" selected":""}>${d}</option>`).join("")}</select>`;
+let unsubs=[],skip=false;
+const clear=()=>{unsubs.forEach(u=>u());unsubs=[]};
 
-/* ---------- calendar ---------- */
-const NAV='<div class="nv"><button class="l" id="pv">‹ Pehle</button><b id="mn"></b><button class="l" id="nx">Aage ›</button></div>';
-function nav(view,go){
-  const mn=document.getElementById("mn"),nx=document.getElementById("nx");
-  const upd=()=>{mn.textContent=MN(view.y,view.m);nx.disabled=mk(view.y,view.m)>=mon};
-  document.getElementById("pv").onclick=()=>{view.m--;if(view.m<0){view.m=11;view.y--}upd();go()};
-  nx.onclick=()=>{view.m++;if(view.m>11){view.m=0;view.y++}upd();go()};
-  upd();
+const dg=document.createElement("dialog");document.body.append(dg);
+const show=h=>{dg.innerHTML=h+`<button class="l" onclick="this.closest('dialog').close()">${t("Close")}</button>`;dg.showModal()};
+
+function per(u){
+  const s=Math.min(Math.max(+u.ms||1,1),28),a=D>=s?new Date(Y,M,s):new Date(Y,M-1,s),b=new Date(a.getFullYear(),a.getMonth()+1,s-1);
+  return{a,b,days:Math.round((b-a)/864e5)+1};
 }
-function cal(c,uid,edit){
-  let h=`<div class="cal">${"SMTWTFS".split("").map(x=>`<div class="hh">${x}</div>`).join("")}${"<div></div>".repeat(c.first)}`;
-  c.days.forEach(x=>{
-    const ok=x.ds<=today&&(edit||x.st==="p");
-    h+=`<button class="d d-${x.st}${x.ds===today?" tod":""}" data-a="day" data-u="${uid}" data-day="${x.ds}"${ok?"":" disabled"}>${x.d}</button>`;
+function stats(u,recs){
+  const p=per(u),A=ds(p.a),B=ds(p.b),sh=u.shift||8,sal=u.sal||0;
+  const mine=recs.filter(r=>r.uid===u.id&&r.date>=A&&r.date<=B),tr=mine.find(r=>r.date===today);
+  let ot=0,mn=0;
+  mine.forEach(r=>{if(r.in&&r.out){const d=(r.out-r.in)/36e5-sh;d>0?ot+=d:mn-=d}});
+  const e=Math.min(p.days,Math.round((new Date(Y,M,D)-p.a)/864e5)+(tr?1:0));
+  let off=0;for(let i=0;i<e;i++)if(new Date(p.a.getFullYear(),p.a.getMonth(),p.a.getDate()+i).getDay()===+u.off)off++;
+  const pr=mine.length,ab=Math.max(0,e-off-pr),pd=sal/p.days,adj=ot*(u.rate||0)-mn*pd/sh;
+  return{tr,pr,ab,ot,mn,mine,p,so:pd*(e-ab)+adj,full:sal-ab*pd+adj};
+}
+const badge=r=>!r?.in?`<span class="st a">${t("Absent")}</span>`:r.out?`<span class="st o">${t("Out")} ${tm(r.out)}</span>`:`<span class="st p">${t("Present")}</span>`;
+const grid=s=>`<div class="s"><div>${t("Present days")}<b>${s.pr}</b></div><div>${t("Absent days")}<b>${s.ab}</b></div><div>${t("Overtime")}<b>${s.ot.toFixed(1)} h</b></div><div>${t("Minus time")}<b>${s.mn.toFixed(1)} h</b></div><div>${t("Salary so far")}<b>${rs(s.so)}</b></div><div>${t("Full month salary")}<b>${rs(s.full)}</b></div></div>`;
+const bar=u=>`<div class="top"><div><h1>${esc(u.name)}</h1><div class="m">${t(u.role==="host"?"Host":"Servant")}</div></div><div><button class="l" id="lg">${L==="hi"?"EN":"हिंदी"}</button><button class="l" id="out">${t("Logout")}</button></div></div>`;
+const bindOut=()=>{q("out").onclick=()=>signOut(auth);q("lg").onclick=()=>tg(()=>route(auth.currentUser))};
+
+const shot=()=>new Promise(res=>{const i=document.createElement("input");i.type="file";i.accept="image/*";i.setAttribute("capture","user");
+  i.onchange=()=>{const f=i.files[0];if(!f)return res(null);const im=new Image();im.onload=()=>{const c=document.createElement("canvas"),k=Math.min(1,360/im.width);c.width=im.width*k;c.height=im.height*k;c.getContext("2d").drawImage(im,0,0,c.width,c.height);res(c.toDataURL("image/jpeg",.5))};im.src=URL.createObjectURL(f)};i.click()});
+const loc=()=>new Promise(r=>navigator.geolocation?navigator.geolocation.getCurrentPosition(p=>r([+p.coords.latitude.toFixed(5),+p.coords.longitude.toFixed(5)]),()=>r(null),{timeout:8000,enableHighAccuracy:true}):r(null));
+async function punch(u,k){
+  const ph=await shot();if(!ph)return;
+  const l=await loc(),id=`${u.id}_${today}`;
+  await setDoc(doc(db,"attendance",id),{uid:u.id,hostId:u.hostId,month:mon,date:today,[k]:Date.now(),["l"+k]:l},{merge:true});
+  await setDoc(doc(db,"photos",`${id}_${k}`),{uid:u.id,hostId:u.hostId,d:ph});
+}
+
+async function xl(list,recs,name){
+  if(!window.XLSX)await new Promise((ok,no)=>{const s=document.createElement("script");s.src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js";s.onload=ok;s.onerror=()=>no({message:"Excel library load nahi hui / could not load"});document.head.append(s)});
+  const wb=XLSX.utils.book_new(),fm=x=>x?new Date(x).toLocaleString():"",mp=l=>l?`https://maps.google.com/?q=${l}`:"";
+  XLSX.utils.book_append_sheet(wb,XLSX.utils.json_to_sheet(list.map(u=>{const s=stats(u,recs);return{Name:u.name,Username:u.un,Present:s.pr,Absent:s.ab,"Overtime h":+s.ot.toFixed(2),"Minus h":+s.mn.toFixed(2),"Salary so far":Math.round(s.so),"Full month":Math.round(s.full)}})),"Summary");
+  list.forEach((u,i)=>{
+    const rows=recs.filter(r=>r.uid===u.id).sort((a,b)=>a.date<b.date?-1:1).map(r=>{const h=r.in&&r.out?(r.out-r.in)/36e5:0,d=h-(u.shift||8);return{Date:r.date,In:fm(r.in),Out:fm(r.out),Hours:+h.toFixed(2),Overtime:r.out&&d>0?+d.toFixed(2):0,Minus:r.out&&d<0?+(-d).toFixed(2):0,"In location":mp(r.lin),"Out location":mp(r.lout)}});
+    XLSX.utils.book_append_sheet(wb,XLSX.utils.json_to_sheet(rows.length?rows:[{Date:""}]),`${i+1}-${u.name}`.replace(/[\\\/?*\[\]:]/g,"").slice(0,31));
   });
-  const ab=c.days.filter(x=>x.st==="a").map(x=>x.d);
-  return h+`</div><div class="lg"><span class="p">● Aaya</span><span class="a">● Absent</span><span class="o">● Weekly off</span></div>
-  <div class="m" style="margin-top:8px">Absent din: <b>${ab.length?ab.join(", "):"koi nahi"}</b></div>
-  ${edit?'<div class="m" style="margin-top:4px">Kisi bhi din par tap karke timing edit karo.</div>':""}`;
+  XLSX.writeFile(wb,name+".xlsx");
 }
 
-/* ---------- popup ---------- */
-const modal=h=>{const o=document.createElement("div");o.className="ov";o.innerHTML=`<div class="sh">${h}<div class="me"></div></div>`;
-  o.addEventListener("click",e=>{if(e.target===o||e.target.closest("[data-x]"))o.remove()});document.body.appendChild(o);return o};
-const merr=(o,x)=>{o.querySelector(".me").textContent=typeof x==="string"?x:(MSG[x.code]||x.message)};
-
-function dayModal(u,ds,edit,r,hid){
-  const w=wk(r),sm=(u.shift||8)*60;
-  const info=r?`<div class="row"><div><div class="m">In</div><div class="big">${tm(r.in)}</div></div><div><div class="m">Out</div><div class="big">${tm(r.out)}</div></div></div>
-  ${w!=null?`<p class="m">Kaam: <b>${hm(w)}</b> · ${w>=sm?`Overtime <b class="p">+${hm(w-sm)}</b>`:`Jaldi/kam time <b class="a">−${hm(sm-w)}</b>`}</p>`:""}
-  <div class="row">${pic(r.inPhoto,"In")}${pic(r.outPhoto,"Out")}</div>`:'<p class="m">Is din attendance nahi hai (absent / off).</p>';
-  const ed=edit?`<div class="row" style="margin-top:12px"><div><label>In time</label><input id="ei" type="time" value="${r?.in?hhmm(r.in):""}"></div><div><label>Out time</label><input id="eo" type="time" value="${r?.out?hhmm(r.out):""}"></div></div>
-  <div class="row"><button id="es">Save</button>${r?'<button class="r" id="ed">Absent karo</button>':""}</div>`:"";
-  const o=modal(`<h2>${esc(u.name)} · ${fdate(ds)}</h2>${info}${ed}<button class="l" data-x style="margin-top:8px">Band karo</button>`);
-  if(!edit)return;
-  const ref=doc(db,"attendance",`${u.id}_${ds}`);
-  o.querySelector("#es").onclick=async()=>{
-    const a=o.querySelector("#ei").value,b=o.querySelector("#eo").value;
-    if(!a)return merr(o,"In time daalo (present mark karne ke liye).");
-    const i=new Date(`${ds}T${a}`).getTime(),t=b?new Date(`${ds}T${b}`).getTime():null;
-    if(t&&t<=i)return merr(o,"Out time, In time ke baad ka hona chahiye.");
-    try{await setDoc(ref,{uid:u.id,hostId:hid,month:ds.slice(0,7),date:ds,in:i,out:t},{merge:true});o.remove()}catch(e){merr(o,e)}
-  };
-  const del=o.querySelector("#ed");
-  if(del)del.onclick=async()=>{
-    if(!confirm("Is din ko absent mark karna hai? In/Out record hat jayega."))return;
-    try{await deleteDoc(ref);o.remove()}catch(e){merr(o,e)}
-  };
-}
-
-function editModal(s){
-  const o=modal(`<h2>${esc(s.name)} — edit</h2>
-  <label>Naam</label><input id="en" value="${esc(s.name)}">
-  <div class="row"><div><label>Monthly salary (₹)</label><input id="es_" type="number" inputmode="numeric" value="${s.sal||0}"></div><div><label>Overtime rate / ghanta (₹)</label><input id="er" type="number" inputmode="numeric" value="${s.rate||0}"></div></div>
-  <div class="row"><div><label>Shift ghante</label><input id="eh" type="number" step="0.5" value="${s.shift||8}"></div><div><label>Weekly off</label><select id="eo"><option value="-1">Koi nahi</option>${DAYS.map((d,i)=>`<option value="${i}"${Number(s.off)===i?" selected":""}>${d}</option>`).join("")}</select></div></div>
-  <button id="sv" style="width:100%">Save</button><button class="l" data-x style="margin-top:8px">Band karo</button>`);
-  o.querySelector("#sv").onclick=async()=>{
-    const v=i=>o.querySelector("#"+i).value,nm=v("en").trim();
-    if(!nm)return merr(o,"Naam likho.");
-    if(!(+v("eh")>0))return merr(o,"Shift ghante sahi bharo.");
-    try{await updateDoc(doc(db,"users",s.id),{name:nm,sal:+v("es_")||0,rate:+v("er")||0,shift:+v("eh"),off:+v("eo")});o.remove()}catch(e){merr(o,e)}
-  };
-}
-
-async function removeStaff(s,hid){
-  if(!confirm(`${s.name} ko hataana hai? Uska saara attendance record bhi delete ho jayega.`))return;
-  try{
-    const sn=await getDocs(query(collection(db,"attendance"),where("hostId","==",hid),where("uid","==",s.id)));
-    for(let i=0;i<sn.docs.length;i+=400){const b=writeBatch(db);sn.docs.slice(i,i+400).forEach(d=>b.delete(d.ref));await b.commit()}
-    await deleteDoc(doc(db,"users",s.id));
-  }catch(e){say(e)}
-}
-
-/* ---------- login ---------- */
 function login(){
   clear();let reg=false;
-  const draw=()=>{$.innerHTML=`<div class="wel">Yash Infotech me aapka swagat hai 🙏</div><div class="card"><h1>Attendance & Staff</h1><p class="m">${reg?"Host account banao":"Login karo"}</p>
-  ${reg?'<label>Aapka naam</label><input id="nm" autocomplete="name">':""}
-  <label>Username</label><input id="un" autocapitalize="none" autocomplete="username">
-  <label>Password</label><input id="pw" type="password" autocomplete="${reg?"new-password":"current-password"}">
-  <button id="go" style="width:100%">${reg?"Create host account":"Login"}</button>
-  <div id="err"></div><button class="l" id="sw">${reg?"Pehle se account hai? Login":"Naya host account banao"}</button></div>`;
-  document.getElementById("sw").onclick=()=>{reg=!reg;draw()};
-  document.getElementById("go").onclick=async()=>{
-    const un=document.getElementById("un").value,pw=document.getElementById("pw").value;
-    if(!un.trim()||!pw)return say({message:"Username aur password dono bharo."});
+  const draw=()=>{$.innerHTML=`<div class="card"><div class="hd"><h1>${t("Attendance & Staff")}</h1><button class="l" id="lg">${L==="hi"?"EN":"हिंदी"}</button></div><p class="m">${t(reg?"New host account":"Login")}</p>
+  ${reg?`<label>${t("Your name")}</label><input id="nm" autocomplete="name">`:""}
+  <label>${t("Username")}</label><input id="un" autocapitalize="none" autocomplete="username">
+  <label>${t("Password")}</label><input id="pw" type="password" autocomplete="${reg?"new-password":"current-password"}">
+  <button id="go" style="width:100%">${t(reg?"Create host account":"Login")}</button>
+  <div id="err" class="er"></div><button class="l" id="sw">${t(reg?"Have an account? Login":"New host account")}</button></div>`;
+  q("lg").onclick=()=>tg(login);
+  q("sw").onclick=()=>{reg=!reg;draw()};
+  q("go").onclick=async()=>{
+    const un=v("un"),pw=v("pw");
+    if(!un.trim()||!pw)return say({message:"Fill username and password."});
     try{
       if(reg){
-        const nm=document.getElementById("nm").value.trim();
-        if(!nm)return say({message:"Naam likho."});
+        const nm=v("nm").trim();if(!nm)return say({message:"Enter your name."});
         skip=true;
         const c=await createUserWithEmailAndPassword(auth,E(un),pw);
         await setDoc(doc(db,"users",c.user.uid),{role:"host",name:nm,un:un.trim(),hostId:c.user.uid});
@@ -214,95 +134,91 @@ function login(){
   draw();
 }
 
-/* ---------- servant ---------- */
-const pick=()=>new Promise(r=>{const i=document.createElement("input");i.type="file";i.accept="image/*";i.capture="user";i.onchange=()=>r(i.files[0]);i.click()});
-const shrink=f=>new Promise((ok,no)=>{const im=new Image(),u=URL.createObjectURL(f);im.onload=()=>{const k=Math.min(1,320/im.width),c=document.createElement("canvas");c.width=im.width*k;c.height=im.height*k;c.getContext("2d").drawImage(im,0,0,c.width,c.height);URL.revokeObjectURL(u);ok(c.toDataURL("image/jpeg",.6))};im.onerror=no;im.src=u});
-
 function servant(u){
-  clear();const view={y:Y,m:M};let cur=[],recs=[];
-  const sm=(u.shift||8)*60;
-  $.innerHTML=`${bar(u)}<div class="card"><div class="hd"><h2>Aaj</h2><span id="b"></span></div>
-  <div class="row" style="margin:12px 0"><div><div class="m">In</div><div class="big" id="i">--</div></div><div><div class="m">Out</div><div class="big" id="o">--</div></div></div>
-  <div class="row"><button class="g" id="ci">Check in 📷</button><button class="r" id="co">Check out 📷</button></div>
-  <div class="m" style="margin-top:8px">Check in aur check out par selfie khichni hogi.</div><div class="m" id="wk" style="margin-top:6px"></div>
-  <div class="row" id="pics" style="margin-top:10px"></div><div id="err"></div></div>
-  <div class="card"><h2>Meri attendance</h2>${NAV}<div id="g"></div></div>`;
+  clear();let recs=[];
+  $.innerHTML=`${bar(u)}<div class="card"><div class="hd"><h2>${t("Today")}</h2><span id="b"></span></div>
+  <div class="row" style="margin:12px 0"><div><div class="m">${t("In")}</div><div class="big" id="i">--</div></div><div><div class="m">${t("Out")}</div><div class="big" id="o">--</div></div></div>
+  <div class="row"><button class="g" id="ci">${t("Check in")}</button><button class="r" id="co">${t("Check out")}</button></div><div class="m" style="margin-top:8px">📷 + 📍</div><div id="err" class="er"></div></div>
+  <div class="card"><div class="hd"><h2>${t("This period")}</h2><button class="l" id="x">${t("Excel")}</button></div><div id="g"></div></div>`;
   bindOut();
-  const ref=doc(db,"attendance",`${u.id}_${today}`);
-  const drawM=()=>{const c=calc(u,recs,view.y,view.m);document.getElementById("g").innerHTML=grid(c)+cal(c,u.id,false)};
-  const load=()=>{
-    const key=mk(view.y,view.m);
-    if(key===mon){if(attU){attU();attU=null}recs=cur;drawM()}
-    else watch(query(collection(db,"attendance"),where("uid","==",u.id),where("month","==",key)),sn=>{recs=sn.docs.map(d=>d.data());drawM()});
-  };
-  nav(view,load);
-  unsubs.push(onSnapshot(query(collection(db,"attendance"),where("uid","==",u.id),where("month","==",mon)),sn=>{
-    cur=sn.docs.map(d=>d.data());const c=calc(u,cur,Y,M),t=c.t,w=wk(t);
-    document.getElementById("b").innerHTML=badge(c);
-    document.getElementById("i").textContent=tm(t?.in);document.getElementById("o").textContent=tm(t?.out);
-    document.getElementById("pics").innerHTML=pic(t?.inPhoto,"In")+pic(t?.outPhoto,"Out");
-    document.getElementById("wk").innerHTML=w!=null?`Aaj ka kaam: <b>${hm(w)}</b> · ${w>=sm?`Overtime <b class="p">+${hm(w-sm)}</b>`:`Jaldi/kam time <b class="a">−${hm(sm-w)}</b>`}`:"";
-    document.getElementById("ci").disabled=!!t;document.getElementById("co").disabled=!t||!!t.out;
-    if(mk(view.y,view.m)===mon){recs=cur;drawM()}
+  unsubs.push(onSnapshot(query(collection(db,"attendance"),where("uid","==",u.id)),sn=>{
+    recs=sn.docs.map(d=>d.data());const s=stats(u,recs),r=s.tr;
+    q("b").innerHTML=badge(r);q("i").textContent=tm(r?.in);q("o").textContent=tm(r?.out);
+    q("ci").disabled=!!r?.in;q("co").disabled=!r?.in||!!r.out;q("g").innerHTML=grid(s);
   },say));
-  document.getElementById("g").onclick=e=>{
-    const b=e.target.closest('[data-a="day"]');if(!b)return;
-    dayModal(u,b.dataset.day,false,recs.find(r=>r.date===b.dataset.day),u.hostId);
-  };
-  document.getElementById("ci").onclick=async()=>{const f=await pick();if(!f)return;try{const p=await shrink(f);await setDoc(ref,{uid:u.id,hostId:u.hostId,month:mon,date:today,in:Date.now(),out:null,inPhoto:p})}catch(e){say(e)}};
-  document.getElementById("co").onclick=async()=>{const f=await pick();if(!f)return;try{const p=await shrink(f);await setDoc(ref,{out:Date.now(),outPhoto:p},{merge:true})}catch(e){say(e)}};
+  q("ci").onclick=()=>punch(u,"in").catch(say);q("co").onclick=()=>punch(u,"out").catch(say);
+  q("x").onclick=()=>xl([u],recs,u.un).catch(say);
 }
 
-/* ---------- host ---------- */
 function host(u){
-  clear();let staff=[],recs=[];const open=new Set(),view={y:Y,m:M};
-  $.innerHTML=`${bar(u)}<div id="sum"></div><div class="card" style="padding:4px 0">${NAV}</div><div id="list"></div>
-  <div class="card"><details><summary>Naya servant jodo</summary><div style="margin-top:12px">
-  <label>Naam</label><input id="sn"><label>Username</label><input id="su" autocapitalize="none"><label>Password (min 6)</label><input id="sp" type="password">
-  <div class="row"><div><label>Monthly salary (₹)</label><input id="ss" type="number" inputmode="numeric"></div><div><label>Overtime rate / ghanta (₹)</label><input id="sr" type="number" inputmode="numeric"></div></div>
-  <div class="row"><div><label>Shift ghante</label><input id="sh" type="number" step="0.5" value="8"></div><div><label>Weekly off</label><select id="so"><option value="-1">Koi nahi</option>${DAYS.map((d,i)=>`<option value="${i}">${d}</option>`).join("")}</select></div></div>
-  <button id="add" style="width:100%">Servant add karo</button><div id="err"></div></div></details></div>`;
+  clear();let staff=[],recs=[],open=null,tmr;
+  $.innerHTML=`${bar(u)}<div id="list"></div>
+  <div class="card"><details><summary>${t("Add servant")}</summary><div style="margin-top:12px">
+  <label>${t("Name")}</label><input id="sn"><label>${t("Username")}</label><input id="su" autocapitalize="none"><label>${t("Password")} (6+)</label><input id="sp" type="password">
+  <div class="row"><div><label>${t("Monthly salary (₹)")}</label><input id="ss" type="number" inputmode="numeric"></div><div><label>${t("Overtime rate / hour (₹)")}</label><input id="sr" type="number" inputmode="numeric"></div></div>
+  <div class="row"><div><label>${t("Shift hours")}</label><input id="sh" type="number" value="8"></div><div><label>${t("Salary month starts on day")}</label><input id="sd" type="number" min="1" max="28" value="1"></div></div>
+  <label>${t("Weekly off")}</label>${offSel(-1)}
+  <button id="add" style="width:100%">${t("Add")}</button><div id="err" class="er"></div></div></details></div>`;
   bindOut();
-  const list=document.getElementById("list"),sum=document.getElementById("sum");
+  const arm=()=>{clearTimeout(tmr);if(open)tmr=setTimeout(()=>{if(dg.open)return arm();open=null;draw()},3e4)};
+  const hset=(s,p)=>setDoc(doc(db,"attendance",`${s.id}_${today}`),{uid:s.id,hostId:u.id,month:mon,date:today,...p},{merge:true}).catch(say);
+  const pt=(r,k)=>r[k]?`${tm(r[k])}<button class="l" data-a="p" data-x="${r.uid}_${r.date}_${k}">📷</button>${r["l"+k]?`<a href="https://maps.google.com/?q=${r["l"+k]}" target="_blank" rel="noopener">📍</a>`:""}`:"--";
   const draw=()=>{
-    const cur=mk(view.y,view.m)===mon;
-    const cs=staff.map(s=>({s,c:calc(s,recs,view.y,view.m)}));
-    if(cur&&cs.length){
-      const pr=cs.filter(x=>x.c.t),off=cs.filter(x=>!x.c.t&&x.c.td==="o"),ab=cs.filter(x=>!x.c.t&&x.c.td!=="o");
-      sum.innerHTML=`<div class="card"><h2>Aaj ka haal</h2><div class="s"><div>Present<b class="p">${pr.length}</b></div><div>Absent<b class="a">${ab.length}</b></div></div>
-      ${pr.length?`<div class="m" style="margin-top:8px">Present: ${pr.map(x=>esc(x.s.name)).join(", ")}</div>`:""}
-      ${ab.length?`<div class="m" style="margin-top:4px">Absent: ${ab.map(x=>esc(x.s.name)).join(", ")}</div>`:""}
-      ${off.length?`<div class="m" style="margin-top:4px">Weekly off: ${off.map(x=>esc(x.s.name)).join(", ")}</div>`:""}</div>`;
-    }else sum.innerHTML="";
-    list.innerHTML=cs.length?cs.map(({s,c})=>`<div class="card"><div class="hd"><h2>${esc(s.name)}</h2>${cur?badge(c):""}</div>
-      <div class="m">@${esc(s.un)} · Shift ${s.shift||8}h · Off: ${s.off>=0?DAYS[s.off]:"koi nahi"}</div>
-      ${cur?`<div class="m">In ${tm(c.t?.in)} · Out ${tm(c.t?.out)}</div>${c.t&&(c.t.inPhoto||c.t.outPhoto)?`<div class="row" style="margin-top:8px">${pic(c.t.inPhoto,"In")}${pic(c.t.outPhoto,"Out")}</div>`:""}`:""}
-      ${grid(c)}
-      <div class="row acts"><button class="l" data-a="cal" data-u="${s.id}">${open.has(s.id)?"Calendar chhupao ▴":"Calendar dekho ▾"}</button><button class="l" data-a="ed" data-u="${s.id}">Edit</button><button class="l rm" data-a="rm" data-u="${s.id}">Hatao</button></div>
-      ${open.has(s.id)?cal(c,s.id,true):""}</div>`).join("")
-      :'<div class="card m">Abhi koi servant nahi hai. Neeche "Naya servant jodo" se add karo.</div>';
+    const pn=staff.filter(s=>recs.some(r=>r.uid===s.id&&r.date===today&&r.in));
+    q("list").innerHTML=`<div class="card"><div class="hd"><h2>${t("Present today")}: ${pn.length}/${staff.length}</h2><button class="l" data-a="xa">${t("All Excel")}</button></div><div class="m">${pn.map(s=>esc(s.name)).join(", ")||"--"}</div></div>`+
+    (staff.length?staff.map(s=>{const st=stats(s,recs),o=open===s.id;
+      return`<div class="card"><div class="hd" data-a="o" data-id="${s.id}" style="cursor:pointer"><div><h2>${esc(s.name)}</h2><div class="m">${t("In")} ${tm(st.tr?.in)}, ${t("Out")} ${tm(st.tr?.out)}</div></div>${badge(st.tr)}</div>`+
+      (o?`${grid(st)}<div class="bt"><button class="g" data-a="ci" data-id="${s.id}">${t("Check in now")}</button><button class="r" data-a="co" data-id="${s.id}">${t("Check out now")}</button><button class="k" data-a="tt" data-id="${s.id}">${t("Time")}</button><button class="k" data-a="e" data-id="${s.id}">${t("Edit")}</button><button class="k" data-a="x" data-id="${s.id}">${t("Excel")}</button></div>
+      <div style="margin-top:10px">${[...st.mine].sort((a,b)=>a.date<b.date?1:-1).map(r=>`<div class="rw"><b>${r.date.slice(5)}</b><span>${pt(r,"in")}</span><span>${pt(r,"out")}</span></div>`).join("")}</div>`:"")+`</div>`}).join(""):`<div class="card m">${t("No servant yet. Add one below.")}</div>`);
   };
-  list.onclick=e=>{
+  q("list").onclick=async e=>{
     const b=e.target.closest("[data-a]");if(!b)return;
-    const s=staff.find(x=>x.id===b.dataset.u);if(!s)return;
-    const a=b.dataset.a;
-    if(a==="cal"){open.has(s.id)?open.delete(s.id):open.add(s.id);draw()}
-    else if(a==="ed")editModal(s);
-    else if(a==="rm")removeStaff(s,u.id);
-    else if(a==="day"){const ds=b.dataset.day;dayModal(s,ds,true,recs.find(r=>r.uid===s.id&&r.date===ds),u.id)}
+    const a=b.dataset.a,id=b.dataset.id,s=staff.find(x=>x.id===id);
+    if(a==="o"){open=open===id?null:id;draw()}
+    else if(a==="xa")xl(staff,recs,"all-staff").catch(say);
+    else if(a==="x")xl([s],recs,s.un).catch(say);
+    else if(a==="ci")hset(s,{in:Date.now(),out:null});
+    else if(a==="co")hset(s,{out:Date.now()});
+    else if(a==="e")edit(s);else if(a==="tt")timed(s);
+    else if(a==="p"){const d=await getDoc(doc(db,"photos",b.dataset.x)).catch(say);show(d?.exists()?`<img src="${d.data().d}" alt="" style="width:100%;border-radius:8px">`:`<p class="m">${t("No photo")}</p>`)}
+    arm();
   };
-  const sub=()=>{recs=[];draw();watch(query(collection(db,"attendance"),where("hostId","==",u.id),where("month","==",mk(view.y,view.m))),sn=>{recs=sn.docs.map(d=>d.data());draw()})};
+  const edit=s=>{
+    show(`<h2>${t("Edit")}: ${esc(s.name)}</h2><label>${t("Name")}</label><input id="en" value="${esc(s.name)}">
+    <div class="row"><div><label>${t("Monthly salary (₹)")}</label><input id="ss2" type="number" value="${s.sal||0}"></div><div><label>${t("Overtime rate / hour (₹)")}</label><input id="sr2" type="number" value="${s.rate||0}"></div></div>
+    <div class="row"><div><label>${t("Shift hours")}</label><input id="sh2" type="number" value="${s.shift||8}"></div><div><label>${t("Salary month starts on day")}</label><input id="sd2" type="number" min="1" max="28" value="${s.ms||1}"></div></div>
+    <label>${t("Weekly off")}</label>${offSel(s.off)}
+    <label>${t("New username")}</label><input id="nun" autocapitalize="none" placeholder="${esc(s.un)}"><label>${t("New password")}</label><input id="npw" type="password"><label>${t("Current password")}</label><input id="opw" type="password">
+    <button id="sv" style="width:100%">${t("Save")}</button><div id="de" class="er"></div>`);
+    q("sv").onclick=async()=>{
+      try{
+        const nun=v("nun").trim(),npw=v("npw");
+        if(nun||npw){const c=await signInWithEmailAndPassword(auth2,E(s.un),v("opw"));if(npw)await updatePassword(c.user,npw);if(nun)await updateEmail(c.user,E(nun));await signOut(auth2)}
+        await setDoc(doc(db,"users",s.id),{name:v("en").trim()||s.name,un:nun||s.un,sal:+v("ss2")||0,rate:+v("sr2")||0,shift:+v("sh2")||8,off:+v("so"),ms:+v("sd2")||1},{merge:true});
+        dg.close();
+      }catch(e){say(e,"de")}
+    };
+  };
+  const timed=s=>{
+    show(`<h2>${t("Time")}: ${esc(s.name)}</h2><label>${t("Date")}</label><input id="td" type="date" value="${today}">
+    <div class="row"><div><label>${t("In")}</label><input id="ti" type="time"></div><div><label>${t("Out")}</label><input id="to" type="time"></div></div>
+    <button id="sv" style="width:100%">${t("Save")}</button><div id="de" class="er"></div>`);
+    q("sv").onclick=async()=>{
+      const d=v("td"),f=x=>v(x)?new Date(`${d}T${v(x)}`).getTime():undefined,p={uid:s.id,hostId:u.id,month:d.slice(0,7),date:d};
+      if(f("ti"))p.in=f("ti");if(f("to"))p.out=f("to");
+      try{await setDoc(doc(db,"attendance",`${s.id}_${d}`),p,{merge:true});dg.close()}catch(e){say(e,"de")}
+    };
+  };
   unsubs.push(onSnapshot(query(collection(db,"users"),where("hostId","==",u.id)),sn=>{staff=sn.docs.filter(d=>d.data().role==="servant").map(d=>({id:d.id,...d.data()}));draw()},say));
-  nav(view,sub);sub();
-  document.getElementById("add").onclick=async()=>{
-    const v=i=>document.getElementById(i).value;
-    if(!v("sn").trim()||!v("su").trim()||v("sp").length<6)return say({message:"Naam, username aur 6+ akshar ka password bharo."});
+  unsubs.push(onSnapshot(query(collection(db,"attendance"),where("hostId","==",u.id)),sn=>{recs=sn.docs.map(d=>d.data());draw()},say));
+  q("add").onclick=async()=>{
+    if(!v("sn").trim()||!v("su").trim()||v("sp").length<6)return say({message:"Fill name, username and a 6+ character password."});
     try{
       const c=await createUserWithEmailAndPassword(auth2,E(v("su")),v("sp"));
-      await setDoc(doc(db,"users",c.user.uid),{role:"servant",name:v("sn").trim(),un:v("su").trim(),hostId:u.id,sal:+v("ss")||0,rate:+v("sr")||0,shift:+v("sh")||8,off:+v("so"),joined:today});
+      await setDoc(doc(db,"users",c.user.uid),{role:"servant",name:v("sn").trim(),un:v("su").trim(),hostId:u.id,sal:+v("ss")||0,rate:+v("sr")||0,shift:+v("sh")||8,off:+v("so"),ms:+v("sd")||1});
       await signOut(auth2);
-      ["sn","su","sp","ss","sr"].forEach(i=>document.getElementById(i).value="");
-      say({message:"Servant add ho gaya."});
+      ["sn","su","sp","ss","sr"].forEach(i=>q(i).value="");
+      say({message:"Servant added."});
     }catch(e){say(e)}
   };
 }
@@ -316,6 +232,5 @@ async function route(user){
   }catch(e){login();say(e)}
 }
 onAuthStateChanged(auth,user=>{if(skip)return;user?route(user):login()});
-document.addEventListener("visibilitychange",()=>{if(!document.hidden&&ymd(new Date())!==today)location.reload()});
 if("serviceWorker"in navigator)addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}));
 </script></body></html>
